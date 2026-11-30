@@ -1,0 +1,4 @@
+signal_id,location,vehicle_count,traffic_density
+1,Hyderabad Junction,120,HIGH
+2,Bus Stand Junction,45,LOW
+3,Railway Junction,85,MEDIUM
