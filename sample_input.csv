@@ -1,0 +1,6 @@
+record_id,signal_id,vehicle_count,traffic_density
+101,1,120,HIGH
+102,2,45,LOW
+103,3,85,MEDIUM
+104,1,150,HIGH
+105,2,60,MEDIUM
